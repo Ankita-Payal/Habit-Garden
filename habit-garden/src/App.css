@@ -1,0 +1,210 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.hero-card,
+.habit-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  padding: 1.5rem;
+}
+
+.hero-copy h1 {
+  margin: 0.2rem 0 0.7rem;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #2f855a;
+}
+
+.hero-text {
+  color: #4a5568;
+  line-height: 1.6;
+  max-width: 620px;
+}
+
+.habit-form {
+  margin-top: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.habit-form label {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.form-row {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.form-row input {
+  flex: 1;
+  border: 1px solid #cbd5e0;
+  border-radius: 999px;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+}
+
+.form-row button,
+.delete-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.form-row button {
+  background: #2f855a;
+  color: white;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.section-header span {
+  color: #718096;
+  font-size: 0.95rem;
+}
+
+.habit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.habit-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  border-radius: 16px;
+  background: #f7fafc;
+  border: 1px solid #edf2f7;
+}
+
+.habit-item.completed {
+  background: #f0fff4;
+  border-color: #9ae6b4;
+}
+
+.habit-check {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  color: #2d3748;
+  cursor: pointer;
+}
+
+.habit-item.completed .habit-check span {
+  text-decoration: line-through;
+  color: #718096;
+}
+
+.inline-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.edit-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.edit-row input {
+  flex: 1;
+  border: 1px solid #cbd5e0;
+  border-radius: 999px;
+  padding: 0.7rem 0.9rem;
+}
+
+.primary-btn,
+.secondary-btn,
+.delete-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background: #2b6cb0;
+  color: #ffffff;
+}
+
+.secondary-btn {
+  background: #e2e8f0;
+  color: #2d3748;
+}
+
+.delete-btn {
+  background: #fed7d7;
+  color: #c53030;
+}
+
+.empty-state,
+.error-message {
+  padding: 1rem;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #4a5568;
+}
+
+.error-message {
+  background: #fff5f5;
+  color: #c53030;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 1rem;
+  }
+
+  .form-row,
+  .habit-item,
+  .section-header,
+  .edit-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-row button,
+  .delete-btn,
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+  }
+
+  .inline-actions {
+    width: 100%;
+  }
+}

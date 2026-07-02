@@ -1,0 +1,14 @@
+# Backend
+backend/node_modules/
+backend/.env
+
+# Frontend
+habit-garden/node_modules/
+habit-garden/dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
